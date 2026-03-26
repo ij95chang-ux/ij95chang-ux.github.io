@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>極簡五子棋遊戲</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>五子棋 Gomoku</h1>
+        
+        <div class="game-info">
+            <div id="status">輪到：<span id="current-player" class="black-text">黑子</span></div>
+            <button id="reset-btn">重新開始遊戲</button>
+        </div>
+
+        <div id="board" class="board">
+            <!-- 棋盤星位 (Hoshi) -->
+            <div class="hoshi" style="top: 140px; left: 140px;"></div>
+            <div class="hoshi" style="top: 140px; left: 460px;"></div>
+            <div class="hoshi" style="top: 460px; left: 140px;"></div>
+            <div class="hoshi" style="top: 460px; left: 460px;"></div>
+            <div class="hoshi" style="top: 300px; left: 300px;"></div>
+        </div>
+
+        <div class="instructions">
+            <h3>玩法說明</h3>
+            <ul>
+                <li>黑子先行，黑白輪流落子。</li>
+                <li>直、橫、斜線任一方向連成 <strong>5 顆棋子</strong> 即獲勝。</li>
+                <li>點擊棋盤上的交叉點即可落子。</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
